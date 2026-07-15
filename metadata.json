@@ -1,0 +1,8 @@
+{
+  "name": "Tlaw Automobiles",
+  "description": "A luxury car dealership website with a high-end gallery, preorder capabilities, and an admin portal for inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
